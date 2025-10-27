@@ -1,0 +1,275 @@
+[
+  {
+    "source_row_id": "2",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "octet_out_of_range",
+        "value": "10.0.1.300"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP or mark record for review"
+    ]
+  },
+  {
+    "source_row_id": "3",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "wrong_part_count",
+        "value": "10.0.1"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP or mark record for review"
+    ]
+  },
+  {
+    "source_row_id": "4",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "wrong_part_count",
+        "value": "10.0.1.1.2"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP or mark record for review"
+    ]
+  },
+  {
+    "source_row_id": "5",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "ipv6_or_non_ipv4",
+        "value": "fe80::1%eth0"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP or mark record for review"
+    ]
+  },
+  {
+    "source_row_id": "9",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "non_numeric_or_negative",
+        "value": "abc.def.ghi.jkl"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP or mark record for review"
+    ]
+  },
+  {
+    "source_row_id": "10",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "non_numeric_or_negative",
+        "value": "192.168.1.-1"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP or mark record for review"
+    ]
+  },
+  {
+    "source_row_id": "15",
+    "issues": [
+      {
+        "field": "ip",
+        "type": "wrong_part_count",
+        "value": "N/A"
+      }
+    ],
+    "recommended_actions": [
+      "Correct IP or mark record for review"
+    ]
+  },
+  {
+    "row_id": "6",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "7",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "8",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "9",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "10",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "11",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "12",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "13",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "14",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "15",
+    "field": "mac",
+    "issue_type": "invalid_mac",
+    "reason": "empty",
+    "recommended_action": "Use 12 hex digits; output format aa:bb:cc:dd:ee:ff"
+  },
+  {
+    "row_id": "6",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "7",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "9",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "10",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "11",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "12",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "13",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "14",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "15",
+    "field": "owner",
+    "issue_type": "missing_owner",
+    "reason": "No owner or owner_email present",
+    "recommended_action": "Provide owner_email (preferred) or owner name"
+  },
+  {
+    "row_id": "2",
+    "field": "device_type",
+    "issue_type": "could_not_classify",
+    "reason": "rule:none",
+    "recommended_action": "Provide device model or naming convention hint"
+  },
+  {
+    "row_id": "3",
+    "field": "device_type",
+    "issue_type": "could_not_classify",
+    "reason": "rule:none",
+    "recommended_action": "Provide device model or naming convention hint"
+  },
+  {
+    "row_id": "9",
+    "field": "device_type",
+    "issue_type": "could_not_classify",
+    "reason": "rule:none",
+    "recommended_action": "Provide device model or naming convention hint"
+  },
+  {
+    "row_id": "10",
+    "field": "device_type",
+    "issue_type": "could_not_classify",
+    "reason": "rule:none",
+    "recommended_action": "Provide device model or naming convention hint"
+  },
+  {
+    "row_id": "13",
+    "field": "device_type",
+    "issue_type": "could_not_classify",
+    "reason": "rule:none",
+    "recommended_action": "Provide device model or naming convention hint"
+  },
+  {
+    "row_id": "15",
+    "field": "device_type",
+    "issue_type": "could_not_classify",
+    "reason": "rule:none",
+    "recommended_action": "Provide device model or naming convention hint"
+  },
+  {
+    "row_id": "6",
+    "field": "site",
+    "issue_type": "unknown_site",
+    "reason": "Unrecognized site value 'N/A'",
+    "recommended_action": "Map site to canonical code (e.g., YVR, SFO, DFW)"
+  }
+]

@@ -1,0 +1,16 @@
+ip,ip_valid,ip_version,subnet_cidr,reverse_ptr,normalization_steps,source_row_id,hostname,fqdn,mac,owner,device_type,site,notes,hostname_valid,fqdn_consistent,mac_valid,owner_email,owner_team,device_type_confidence,site_normalized
+192.168.10.5,TRUE,4,192.168.10.0/24,5.10.168.192.in-addr.arpa,ip_trim|ip_parse|ip_normalize|mac_normalized,1,host01,,aa:bb:cc:dd:ee:ff,priya (platform) priya@corp.example.com,private_host,BLR Campus,db host,TRUE,,TRUE,priya@corp.example.com,corp,0.7,BLR
+10.0.1.300,FALSE,,,,ip_trim|ip_invalid_octet_out_of_range|mac_normalized,2,host-02,host-02.local,11:22:33:44:55:66,ops,invalid,HQ Bldg 1,edge gw?,TRUE,TRUE,TRUE,,,1,HQ1
+10.0.1,FALSE,,,,ip_trim|ip_invalid_wrong_part_count|mac_normalized,3,host03,,aa:bb:cc:dd:ee:ff,Jane,unknown,HQ-BUILDING-1,,TRUE,,TRUE,jane@corp.example.com,corp,0.1,HQ1
+10.0.1.1.2,FALSE,,,,ip_trim|ip_invalid_wrong_part_count,4,printer-01,,00:11:22:33:44:55,Facilities,printer,HQ,,TRUE,,TRUE,,,0.8,HQ
+fe80::1%eth0,FALSE,,,,ip_trim|ip_invalid_ipv6_or_non_ipv4,5,iot-cam01,,00:aa:bb:cc:dd:ee,sec,camera,Lab-1,camera PoE on port 3,TRUE,,TRUE,,,0.75,LAB1
+127.0.0.1,TRUE,4,,1.0.0.127.in-addr.arpa,ip_trim|ip_parse|ip_normalize|mac_invalid,6,local-test,,,,loopback,N/A,,TRUE,,,,,1,
+169.254.10.20,TRUE,4,,20.10.254.169.in-addr.arpa,ip_trim|ip_parse|ip_normalize|mac_invalid,7,host-apipa,,,,link_local,,,TRUE,,,,,1,
+10.10.10.10,TRUE,4,10.10.10.0/24,10.10.10.10.in-addr.arpa,ip_trim|ip_parse|ip_normalize|mac_invalid,8,srv-10,,,platform,private_host,BLR campus,,TRUE,,,,,0.7,BLR
+abc.def.ghi.jkl,FALSE,,,,ip_trim|ip_invalid_non_numeric_or_negative|mac_invalid,9,badhost,,,,invalid,,,TRUE,,,,,1,
+192.168.1.-1,FALSE,,,,ip_trim|ip_invalid_non_numeric_or_negative|mac_invalid,10,neg,,,,invalid,,,TRUE,,,,,1,
+192.168.1.255,TRUE,4,192.168.1.0/24,255.1.168.192.in-addr.arpa,ip_trim|ip_parse|ip_normalize|mac_invalid,11,bcast,,,,private_host,,Potential broadcast,TRUE,,,,,0.1,
+192.168.1.0,TRUE,4,192.168.1.0/24,0.1.168.192.in-addr.arpa,ip_trim|ip_parse|ip_normalize|mac_invalid,12,netid,,,,private_host,,Potential network id,TRUE,,,,,0.1,
+8.8.8.8,TRUE,4,,8.8.8.8.in-addr.arpa,ip_trim|ip_parse|ip_normalize|mac_invalid,13,dns-google,,,,dns_resolver,DC-1,,TRUE,,,,,0.95,DC1
+10.10.10.10,TRUE,4,10.10.10.0/24,10.10.10.10.in-addr.arpa,ip_trim|ip_parse|ip_normalize|mac_invalid,14,host-10,,,,private_host,,,TRUE,,,,,0.1,
+N/A,FALSE,,,,ip_trim|ip_invalid_wrong_part_count|mac_invalid,15,missing-ip,,,,invalid,,,TRUE,,,,,1,
